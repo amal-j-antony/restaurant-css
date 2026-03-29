@@ -1,0 +1,48 @@
+ <div class="card">
+            <h3>Butter Chicken</h3>
+            <div class="food-item">
+                <div class="food-text">
+                    <ul>
+                        <li>Indian</li>
+                        <li>Side dish</li>
+                    </ul>
+                    <br>
+                    <p>Forget everything you know about standard, watery takeaway curries. Our CloudNine Butter Chicken
+                        isn't just a dish; it’s the culinary equivalent of a warm hug on a rainy Kochi evening.</p>
+                </div>
+
+                <img src="./media/butter tp.png" alt="">
+            </div>
+
+            <div class="food-info">
+                <span>Serves: 2</span>
+                <div class="pricing">
+                    <span>₹350</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Chicken Biriyani</h3>
+            <div class="food-item">
+                <div class="food-text">
+                    <ul>
+                        <li>Indian</li>
+                        <li>Main course</li>
+                    </ul>
+                    <br>
+                    <p>Imagine lifting the lid of a steaming pot and being greeted by the irresistible aroma of fragrant
+                        basmati rice, slow-cooked spices, and tender, juicy chicken. That’s the magic of Chicken
+                        Biryani.</p>
+                </div>
+                <img src="./media/biriyani-1.jpg" alt="">
+            </div>
+            <div class="food-info">
+                <span>Serves: 2</span>
+                <div class="pricing">
+                    <span>₹350</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>

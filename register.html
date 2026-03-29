@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link
+        href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+          body {
+            height: 100vh;
+            background-color: #EFDFC6;
+            /* display: grid;
+            grid-template-columns: auto;
+            justify-content: center;
+            align-items: center; */
+            font-family: "Roboto", sans-serif;
+        }
+
+        .main {
+            position: absolute;
+            top: 10%;
+            left: 40%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #628141;
+            text-align: center;
+            gap: 10px;
+            width: 400px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+        }
+
+        .logo img {
+            width: 200px;
+        }
+
+        .input-box {
+            width: 300px;
+            height: 30px;
+            /* margin-left: 12%; */
+            background-color: #FAF3E1;
+            /* border: 1px solid black; */
+            border: none;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        #login-btn {
+            width: 300px;
+            height: 40px;
+            background-color: #FA8112;
+            color: #EFDFC6;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        
+        
+
+        #socials button {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            margin: 1px 5px;
+        }
+
+        #socials button:hover {
+            animation: color-shift 1s;
+            cursor: pointer;
+        }
+
+        #pw-forgot, #register {
+            font-size: 1rem;
+            text-decoration: none;
+        }
+
+        a:link {
+            color: #1B211A;
+        }
+
+        a:visited {
+            color: #1B211A;
+        }
+
+        a:hover {
+            color: #fff;
+        }
+
+        #pw-note {
+            height: 40px;
+            text-align: center;
+            /* margin-top: -1px; */
+        }
+
+        @keyframes color-shift {
+            50% {
+                background-color: #FA8112;
+            }
+        }
+    </style>
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="logo">
+            <img src="./media/logo1.png" alt="">
+        </div>
+        <h1>Welcome to CloudNine</h1>
+        <!-- <label for="" id="email">Enter Email and Password</label> -->
+        <input type="email" placeholder="Enter Email ID" class="input-box">
+        <!-- <label for="">Enter Password</label> -->
+        <input type="password" class="input-box" placeholder="Enter password">
+        <input type="password" class="input-box" placeholder="Confirm password">
+        <p id="pw-note">Note: Passwords require minimum 8 charachters and min one of Uppercase, Lowercase and symbols</p>
+        <form action="./index.html">
+            <button id="login-btn">Register</button>
+        </form>
+        
+        <form action="index.html" id="socials">
+            <button><i class="fa-brands fa-google"></i></button>
+            <button><i class="fa-brands fa-facebook-f"></i></button>
+            <button><i class="fa-brands fa-twitter"></i></button>
+        </form>
+    </div>
+</body>
+</html>
